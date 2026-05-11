@@ -6,8 +6,8 @@ import { useMemo, useState } from "react";
 type BurialDay = "" | "weekday" | "saturday" | "sundayHoliday";
 type BurialDepth = "" | "single" | "double";
 
-const PLOT_PRICE = 5500;
-const HEADSTONE_PRICE = 3500;
+const PLOT_PRICE = 6000;
+const HEADSTONE_PRICE = 4000;
 const SATURDAY_SURCHARGE = 700;
 
 export default function PurchaseAgreementPage() {
@@ -40,7 +40,7 @@ export default function PurchaseAgreementPage() {
 
   const burialBasePrice = useMemo(() => {
     if (!services.burial) return 0;
-    if (burialDepth === "single") return 1800;
+    if (burialDepth === "single") return 2000;
     if (burialDepth === "double") return 2000;
     return 0;
   }, [services.burial, burialDepth]);
